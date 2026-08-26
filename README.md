@@ -12,7 +12,7 @@ manifest here as a GitHub Release:
   [pasiv.network](https://pasiv.network).
 - **macOS via Homebrew:**
   ```
-  brew tap simoncrean/pasiv
+  brew tap hash-rate/pasiv
   brew install --cask pasiv
   ```
 - **Headless node (servers / homelab):** `curl -fsSL https://pasiv.network/pasivd.sh | sh`
